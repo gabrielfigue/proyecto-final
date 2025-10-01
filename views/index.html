@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Figue Calzados – Catálogo</title>
+  <meta name="description" content="Sitio simple y minimalista de catálogo de zapatillas. HTML + CSS puro." />
+  <link rel="stylesheet" href="/public/css/index.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+</head>
+
+
+<body>
+
+  <!-- HEADER -->
+<header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Zapas Minimal Home">
+        <span class="logo">Fc</span>
+        <span>Figue <span style="color:var(--primary)">Calzados</span></span>
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#home" class="active">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+</header>  
+
+ <!-- HERO / HOME --> 
+    <section id="home" class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Tu zapatilla a tu alcance </h1>
+        <p>Acompañandote en cada paso que das </p>
+        <a class="cta" href="#catalogo">Ver catálogo</a>
+      </div>
+      <div aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop" alt="Zapatillas blancas minimalistas" />
+      </div>
+    </div>
+
+
+
+<div class="container my-5">
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active">
+        <img class="img" src="/views/IMAGENES/zapat 1.webp" class="d-block mx-auto" alt="Imagen 1">
+      </div>
+      <div class="carousel-item">
+        <img class="img" src="/views/IMAGENES/zapat 2.webp" class="d-block mx-auto" alt="Imagen 2">
+      </div>
+      <div class="carousel-item">
+        <img class="img" src="/views/IMAGENES/zapat 3.webp" class="d-block mx-auto" alt="Imagen 3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</div>
+
+<!-- Bootstrap JS Bundle (incluye Popper) -->
+
+  </section> 
+   <!-- CATALOGO -->  
+    <section id="catalogo">
+    <div class="wrap">
+      <h2 class="section-title">Catálogo</h2>
+      <div class="grid" role="list" aria-label="Productos de zapatillas">
+        <!-- 10 productos del catalogo --><article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/2007701-1200-1200?v=638812059080600000&width=1200&height=1200&aspect=true" alt="Zapatillas Puma Extend Lite Trail De Hombre" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas Puma Extend Lite Trail De Hombre</div>
+        <p class="desc">Cómodo y versátil para uso diario.</p>
+        <div class="price-row">
+          <span class="price">$79.990</span>
+          <span class="chip">Hombre</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card-oferta" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/1886010-1200-1200?v=638756629550900000&width=1200&height=1200&aspect=true" alt="Zapatillas adidas Questar 3 De Hombre" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas adidas Questar 3 De Hombre</div>
+        <p class="desc">Capellada resistente y suela con buen agarre.</p>
+        <div class="price-row">
+          <span class="price">$84.500</span>
+          <span class="chip">Hombre</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/2063784-1200-1200?v=638846341369000000&width=1200&height=1200&aspect=true" alt="Zapatillas adidas Endo Run De Hombre" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas adidas Endo Run De Hombre</div>
+        <p class="desc">Están diseñadas para brindar una pisada amortiguada y estable, ideal para running</p>
+        <div class="price-row">
+          <span class="price">$69.990</span>
+          <span class="chip">Hombre</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/2015058-1200-1200?v=638821454356630000&width=1200&height=1200&aspect=true" alt="Zapatillas Topper T.350" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas Topper T.350 para niños</div>
+        <p class="desc">Amortiguación suave y estilo urbano.</p>
+        <div class="price-row">
+          <span class="price">$92.300</span>
+          <span class="chip">Unisex</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/2015747-1200-1200?v=638821555644300000&width=1200&height=1200&aspect=true" alt="Zapatillas Topper Mamba II De Niños" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas Topper Mamba II De Niños</div>
+        <p class="desc">Nuevo diseño,Mayor altura y comodidad para cada paso.</p>
+        <div class="price-row">
+          <span class="price">$75.000</span>
+          <span class="chip">Mujer</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/1257315-1200-1200?v=638520016251200000&width=1200&height=1200&aspect=true" alt="Zapatillas Puma Scend Pro ADP De Hombre" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas Puma Scend Pro ADP De Hombre</div>
+        <p class="desc">Soporte y tracción para entrenar sin drama.</p>
+        <div class="price-row">
+          <span class="price">$88.900</span>
+          <span class="chip">Running</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/1705380-1200-1200?v=638696923983000000&width=1200&height=1200&aspect=true" alt="Zapatillas Puma Darter Pro Unisex" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas Puma Darter Pro Unisex</div>
+        <p class="desc">Diseñadas para maximizar tu rendimiento, las Puma Darter Pro combinan innovación y comodidad </p>
+        <div class="price-row">
+          <span class="price">$81.200</span>
+          <span class="chip">Unisex</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/1435789-1200-1200?v=638610551644200000&width=1200&height=1200&aspect=true" alt="Zapatillas adidas Stabil 16 Indoor De Hombre" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas adidas Stabil 16 Indoor De Hombre</div>
+        <p class="desc">Zapatillas con soporte para  jugadores dominantes.</p>
+        <div class="price-row">
+          <span class="price">$77.800</span>
+          <span class="chip">Hombre</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/2158208-1200-1200?v=638894155637300000&width=1200&height=1200&aspect=true" alt="Zapatillas adidas Own The Game 3 De Hombre" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas adidas Own The Game 3 De Hombre</div>
+        <p class="desc">Zapatillas de básquet versátiles que ofrecen comodidad durante todo el días.</p>
+        <div class="price-row">
+          <span class="price">$73.400</span>
+          <span class="chip">Hombre</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" role="listitem">
+      <div class="card-media">
+        <img src="https://sporting.vtexassets.com/arquivos/ids/2091238-1200-1200?v=638862834750630000&width=1200&height=1200&aspect=true" alt="Zapatillas adidas Gamecourt 2.0" />
+      </div>
+      <div class="card-body">
+        <div class="title">Zapatillas adidas Gamecourt 2.0 </div>
+        <p class="desc">Comodidad y Tracción para Dominar la Cancha.</p>
+        <div class="price-row">
+          <span class="price">$85.300</span>
+          <span class="chip">Unisex</span>
+        </div>
+      </div>
+    </article>
+
+    
+
+  </div>
+</div>
+  </section>
+
+    <!-- CONTACTO -->  
+  <section id="contacto">
+    <div class="wrap contact">
+      <div>
+        <h2 class="section-title">Contacto</h2>
+        <p style="color:var(--muted); margin:0 0 12px">¿Querés dejar un mensaje? Completá el formulario y listo.</p>
+        <form action="#" method="post" onsubmit="alert('Mensaje enviado (demo)'); return false;">
+          <label>
+            <span style="display:block; margin-bottom:6px; color:var(--muted)">Nombre</span>
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+          </label>
+          <label>
+            <span style="display:block; margin-bottom:6px; color:var(--muted)">Email</span>
+            <input type="email" name="email" placeholder="tu@mail.com" required>
+          </label>
+          <label>
+            <span style="display:block; margin-bottom:6px; color:var(--muted)">Mensaje</span>
+            <textarea name="mensaje" placeholder="Contame lo que necesite|s" required></textarea>
+          </label>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+      <aside aria-label="Datos de contacto" style="background:var(--primary-100); border:1px solid var(--border); border-radius:var(--radius); padding:16px">
+        <h3 style="margin-top:0">Datos</h3>
+        <p style="margin:6px 0">Email: contacto@zapasminimal.test</p>
+        <p style="margin:6px 0">Tel: +54 381 555-0000</p>
+        <p style="margin:6px 0">Dirección: Tucumán, Argentina</p>
+        <p style="margin:12px 0 0; color:var(--muted); font-size:14px"></p>
+      </aside>
+    </div>
+  </section>  <footer>
+    <div class="wrap">
+      <small>© <span id="year"></span> Zapas Minimal</small>
+      <small><a href="#home">Arriba ↑</a></small>
+    </div>
+  </footer> 
+  <script>
+    // año dinámico (sin dependencias)
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+   
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

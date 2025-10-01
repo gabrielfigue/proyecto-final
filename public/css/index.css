@@ -1,0 +1,320 @@
+:root {
+      --bg: #ffffff;
+      --text: #0f172a;
+      /* slate-900 */
+      --muted: #475569;
+      /* slate-600 */
+      --primary: #0a84ff;
+      /* celeste/azul */
+      --primary-100: #e6f2ff;
+      /* muy claro */
+      --card: #ffffff;
+      --border: #e2e8f0;
+      /* slate-200 */
+      --shadow: 0 6px 24px rgba(2, 6, 23, .06), 0 2px 8px rgba(2, 6, 23, .04);
+      --radius: 16px;
+      --container: 1200px;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: var(--bg)
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: saturate(180%) blur(6px);
+      background: rgba(255, 255, 255, .85);
+      border-bottom: 1px solid var(--border)
+    }
+
+    .wrap {
+      max-width: var(--container);
+      margin-inline: auto;
+      padding: 16px 20px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      justify-content: space-between
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: .4px
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), #003a8c);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800
+    }
+
+    .menu {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .menu a {
+      padding: 8px 12px;
+      border-radius: 12px;
+      color: var(--muted)
+    }
+
+    .menu a.active,
+    .menu a:hover {
+      background: var(--primary-100);
+      color: var(--text)
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, var(--primary-100), #ffffff 65%);
+      border-bottom: 1px solid var(--border)
+    }
+
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 24px
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 40px)
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted)
+    }
+
+    .cta {
+      margin-top: 16px;
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-weight: 600
+    }
+
+    .cta:hover {
+      filter: brightness(.95)
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px
+    }
+
+    @media (max-width: 1100px) {
+      .grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero .wrap {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media (max-width: 420px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column
+    }
+
+    .card-oferta {
+      background: var(--card);
+      border: 20px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction:column ;
+      width: 300px;
+    }
+
+    .card-media {
+      aspect-ratio: 1 / 1;
+      background: #f8fafc
+    }
+
+    .card-body {
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px
+    }
+    
+       
+     
+
+    .title {
+      font-size: 15px;
+      font-weight: 700
+    }
+
+    .desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.35
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 4px
+    }
+
+    .price {
+      font-weight: 800
+    }
+
+    .chip {
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted)
+    }
+
+    /* Sections */
+    section {
+      padding: 28px 0
+    }
+
+    .section-title {
+      margin: 0 0 16px;
+      font-size: clamp(20px, 3vw, 26px)
+    }
+
+    /* Contacto */
+    .contact {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 24px
+    }
+
+    @media (max-width: 800px) {
+      .contact {
+        grid-template-columns: 1fr
+      }
+    }
+
+    form {
+      display: grid;
+      gap: 12px
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font: inherit
+    }
+
+    textarea {
+      min-height: 120px
+    }
+
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      border: 0;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-weight: 700;
+      cursor: pointer
+    }
+
+    .btn:hover {
+      filter: brightness(.95)
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #f8fafc;
+      color: #334155
+    }
+
+    footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+     /* Ajuste de imágenes del carrusel */
+    .carousel img {
+      max-width: 400px; /* tamaño deseado */
+      height: auto;
+      margin: auto; /* centra la imagen */
+    }
+
+    /* Flechas visibles sobre fondo claro */
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      filter: invert(1) grayscale(100);
+    }
